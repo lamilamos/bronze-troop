@@ -4,3 +4,4 @@
 - 2025-12-29: improve error handling in deploy script
 - 2026-01-09: document deployment steps
 - 2026-01-09: bump dependency versions
+- 2026-01-09: style landing page
