@@ -6,3 +6,4 @@
 - 2026-01-09: bump dependency versions
 - 2026-01-09: style landing page
 - 2026-01-10: add events for tracking
+- 2026-01-15: add pinata upload helper
