@@ -8,3 +8,4 @@
 - 2026-01-10: add events for tracking
 - 2026-01-15: add pinata upload helper
 - 2026-01-19: add metadata generation script
+- 2026-01-19: update README with setup instructions
