@@ -11,3 +11,4 @@
 - 2026-01-19: update README with setup instructions
 - 2026-01-21: optimize tokenURI loop
 - 2026-01-22: reduce contract size
+- 2026-01-22: add initial project scaffold
